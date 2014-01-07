@@ -1,4 +1,4 @@
-A community curated list of available third party Heka plugins. These plugins are not a part of the core Heka distribution and are not validated or tested by Heka developers.
+A community curated list of available third party Heka plugins. These plugins are not a part of the core Heka distribution. A plugin's inclusion on this list does not imply that it has been validated, tested or endorsed by Heka's developers.
 
 # Inputs
 
