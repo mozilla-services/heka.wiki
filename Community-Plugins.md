@@ -16,3 +16,4 @@ A community curated list of available third party Heka plugins. These plugins ar
 - Atlassian HipChat: https://github.com/christianvozar/heka-hipchat-output
 - Sentry: https://github.com/mozilla-services/heka-mozsvc-plugins
 - Statsd: https://github.com/mozilla-services/heka-mozsvc-plugins
+- Ganglia: https://github.com/SiftScience/heka-ganglia-output
