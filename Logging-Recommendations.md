@@ -17,7 +17,7 @@ Working on Mozilla's Heka project I am seeing more and more user log data and I 
         With a well defined binary format it should be easier to recover data from a corrupt log than from its text counterpart.  The dump tool referenced above should output the offsets of any corruption to alert you of the issue and aid in debugging it.
 
 4. Fix your data at the source not during the transformation.
-	I see a lot of data correction and normalization happening in real-time.  Things like "ios", "IOS", "iphone", "apple" in whatever field all being transformed to "iPhone" for every message going through the system.  If you control the data source fix it there don't spend the CPU cycles fixing it thousands of time a second.
+	I see a lot of data correction and normalization happening in real-time.  Things like "ios", "IOS", "iphone", "apple" in whatever field all being transformed to "iPhone" for every message going through the system.  If you control the data source fix it there don't spend the CPU cycles fixing it thousands of times a second.
 
 5. Timestamps.
 	- Use a high resolution int64 timestamp (milli, micro. or nano seconds since the Unix epoch).
