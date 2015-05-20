@@ -13,6 +13,7 @@ A community curated list of available third party Heka plugins. These plugins ar
 
 - CEF/ArcSight: https://github.com/mozilla-services/heka-mozsvc-plugins
 - Amazon Cloudwatch: https://github.com/mozilla-services/heka-mozsvc-plugins
+- Amazon S3: https://github.com/uohzxela/heka-s3
 - Atlassian HipChat: https://github.com/christianvozar/heka-hipchat-output
 - Sentry: https://github.com/mozilla-services/heka-mozsvc-plugins
 - Statsd: https://github.com/mozilla-services/heka-mozsvc-plugins
