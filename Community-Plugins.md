@@ -4,6 +4,7 @@ A community curated list of available third party Heka plugins. These plugins ar
 
 - Amazon Cloudwatch: https://github.com/mozilla-services/heka-mozsvc-plugins
 - Amazon SNS HTTP Endpoint: https://github.com/bellycard/heka-sns-input
+- Redis PubSub: https://github.com/victorcoder/heka-redis
 
 # Filters
 
