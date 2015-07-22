@@ -10,6 +10,8 @@ A community curated list of available third party Heka plugins. These plugins ar
 
 # Decoders
 
+- Nginx Stub Status: https://gist.github.com/nathwill/300939a73e0f0346f898
+
 # Outputs
 
 - CEF/ArcSight: https://github.com/mozilla-services/heka-mozsvc-plugins
