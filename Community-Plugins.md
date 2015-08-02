@@ -6,11 +6,15 @@ A community curated list of available third party Heka plugins. These plugins ar
 - Amazon SNS HTTP Endpoint: https://github.com/bellycard/heka-sns-input
 - Redis PubSub: https://github.com/victorcoder/heka-redis
 
-# Filters
-
 # Decoders
 
 - Nginx Stub Status: https://gist.github.com/nathwill/300939a73e0f0346f898
+
+# Filters
+
+# Encoders
+
+- OpenTSDB encoder: https://github.com/hynd/heka-tsutils-plugins
 
 # Outputs
 
