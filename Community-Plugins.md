@@ -8,7 +8,8 @@ A community curated list of available third party Heka plugins. These plugins ar
 
 # Decoders
 
-- Nginx Stub Status: https://gist.github.com/nathwill/300939a73e0f0346f898
+- Haproxy HTTP Log Decoder: https://gist.github.com/nathwill/b7a56458b0959f62e7ac
+- KV Pairs Decoder: https://gist.github.com/nathwill/0d28a63e7ff371303bf7
 
 # Filters
 
