@@ -28,7 +28,9 @@ A community curated list of available third party Heka plugins. These plugins ar
 - Statsd: https://github.com/mozilla-services/heka-mozsvc-plugins
 - Ganglia: https://github.com/SiftScience/heka-ganglia-output
 - PostGreSQL / Redshift: https://github.com/Clever/heka-clever-plugins#postgres-output
-- Prometheus: https://github.com/docker-infra/heka-prometheus
+- Prometheus:
+ - https://github.com/docker-infra/heka-prometheus
+ - https://github.com/davidbirdsong/heka-promethus
 
 # Others
 
