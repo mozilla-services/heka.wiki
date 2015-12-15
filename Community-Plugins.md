@@ -11,6 +11,8 @@ A community curated list of available third party Heka plugins. These plugins ar
 - Haproxy HTTP Log Decoder: https://gist.github.com/nathwill/b7a56458b0959f62e7ac
 - KV Pairs Decoder: https://gist.github.com/nathwill/0d28a63e7ff371303bf7
 - Memcached Stats Decoder: https://gist.github.com/nathwill/c96df7e2236dafaffd2a
+- Cisco IOS, Nexus and WLC ; and NetApp cDOT and OnCommand Balance : https://gist.github.com/sathieu/da57ff16a021af38edef
+- Apache's mod_scurity : https://gist.github.com/sathieu/0d74beef1d7bd393ee09
 
 # Filters
 
