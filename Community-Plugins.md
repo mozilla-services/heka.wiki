@@ -5,6 +5,7 @@ A community curated list of available third party Heka plugins. These plugins ar
 - Amazon Cloudwatch: https://github.com/mozilla-services/heka-mozsvc-plugins
 - Amazon SNS HTTP Endpoint: https://github.com/bellycard/heka-sns-input
 - Redis PubSub: https://github.com/victorcoder/heka-redis
+- Redis SandboxInput: https://github.com/nathwill/heka-redis-sandbox-io
 
 # Decoders
 
@@ -33,6 +34,7 @@ A community curated list of available third party Heka plugins. These plugins ar
 - Prometheus:
  - https://github.com/docker-infra/heka-prometheus
  - https://github.com/davidbirdsong/heka-promethus
+- Redis SandboxOutput: https://github.com/nathwill/heka-redis-sandbox-io
 
 # Others
 
