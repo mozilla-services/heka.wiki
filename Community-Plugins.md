@@ -4,6 +4,9 @@ A community curated list of available third party Heka plugins. These plugins ar
 
 - Amazon Cloudwatch: https://github.com/mozilla-services/heka-mozsvc-plugins
 - Amazon SNS HTTP Endpoint: https://github.com/bellycard/heka-sns-input
+- File Polling Directory Input: https://github.com/michaelgibson/heka-file-polling-directory-input
+- Http Directory Input: https://github.com/michaelgibson/heka-http-directory-input
+- Logstreamer Directory Input: https://github.com/michaelgibson/heka-logstreamer-directory-input
 - Redis PubSub: https://github.com/victorcoder/heka-redis
 - Redis SandboxInput: https://github.com/nathwill/heka-redis-sandbox-io
 
@@ -14,12 +17,19 @@ A community curated list of available third party Heka plugins. These plugins ar
 - Memcached Stats Decoder: https://gist.github.com/nathwill/c96df7e2236dafaffd2a
 - Cisco IOS, Nexus and WLC ; and NetApp cDOT and OnCommand Balance : https://gist.github.com/sathieu/da57ff16a021af38edef
 - Apache's mod_scurity : https://gist.github.com/sathieu/0d74beef1d7bd393ee09
+- Stream Aggregator Splitter : https://github.com/michaelgibson/heka-stream-aggregator#streamsplitterdecoder
+- Zlib: https://github.com/michaelgibson/heka-zlib#zlibdecoder
 
 # Filters
+
+- Configuration Management : https://github.com/michaelgibson/heka-config-manager
+- Encoder Filter: https://github.com/michaelgibson/heka-encoder-filter
+- Stream Aggregator Filter : https://github.com/michaelgibson/heka-stream-aggregator#streamaggregatorfilter
 
 # Encoders
 
 - OpenTSDB encoder: https://github.com/hynd/heka-tsutils-plugins
+- Zlib : https://github.com/michaelgibson/heka-zlib#zlibencoder
 
 # Outputs
 
